@@ -1,0 +1,210 @@
+*{
+    padding: 0;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+.hero{
+    background-image: url("images(2)/images/angel.jpg");
+    height: 450px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    align-items: center;
+    justify-content:center ;
+    display: flex;
+    
+}
+.hero h1{
+    font-size: 100px;
+    color: rgba(255, 255, 255, 0.767);
+    
+    
+}
+.parte1 {
+    margin: 30px 0 0 490px;
+    width: 750px;
+    display: flex;   
+    gap: 50px; 
+    
+    
+   
+}
+
+#musica{
+    color:white;
+}
+.text {
+    gap: 30px   ;
+    display: flex;
+    flex-direction: column;
+    justify-content:  center;
+    width: 800px;
+    
+    
+    
+
+}
+
+.parte1 img{  
+    height: 300px;
+    width: 300px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    background-size:cover; 
+    
+    
+
+           
+}
+.text a{
+   
+    background: #FF6666; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);   
+    padding: 10px;    
+    text-align: center;
+    color: white;
+    font-size: 15px;
+    width:180px ;
+    border-radius: 10px;
+    text-decoration: none;
+
+}
+
+.titulo{
+    color: #ff6666;
+}
+
+.parte2 {
+    margin: 30px 0 0 490px;
+    width: 750px;
+    display: flex;   
+    gap: 50px;
+    
+
+    
+   
+}
+.contenido1 {
+    display: flex;
+    flex-direction: column;
+    justify-content:  center;
+    width: 800px;
+    gap: 30px   ;
+    
+
+}
+
+.parte2 img{  
+    
+    height: 300px;
+    width: 300px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    background-size:cover; 
+
+    
+
+           
+}
+.contenido1 a{
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    text-decoration: none;
+    background: #FF6666;   
+    color: white;
+    width:180px ;
+    padding: 10px; 
+    text-align: center;   
+    font-size: 15px;
+    border-radius: 10px;
+
+}
+
+.parte3{
+    background-image: url("images(2)/images/wesley.png");
+    height: 600px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    background-size: cover;    
+    
+
+}
+.contenido2{
+    display: flex;
+    width: 500px;
+    margin: 30px 0 0 550px;
+    flex-direction: column;    
+    text-align: justify;
+    gap: 30px;
+
+}
+.contenido2 h2{
+    font-size: 50px;
+    color: white;
+    
+}
+
+.contenido2 p{
+    color: white;    
+}
+
+.contenido2 a {
+    background: #FF6666;
+    padding: 10px;
+    text-decoration: none;
+    width:180px ;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+
+}
+ul{
+    list-style: none;
+    
+    
+}
+
+.list{
+    display: flex;
+    gap: 20px;    
+    
+}
+
+footer{
+   background: linear-gradient(90deg,rgba(255, 102, 102, 1) 0%, rgba(209, 25, 25, 1) 81%, rgba(242, 104, 113, 1) 100%);
+}
+
+.list li{
+    padding: 10px ;
+}
+.albums{
+    justify-content: center;
+    align-content: center;
+    margin-left: 300px;
+    height: 400px ;
+    display: flex;
+    border-radius: 2px solid white;
+    flex-direction: column;    
+    color: rgb(255, 255, 255);
+    
+}
+
+.albums h2{
+    padding: 20px 0 20px 0;
+    justify-content: center;
+   
+  
+    
+    
+}
+.references{
+    height: 100px;
+    display: flex;
+    margin: 0 40px 0px 40px;
+    border-top: 2px solid white;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    
+}
